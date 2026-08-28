@@ -1,0 +1,10 @@
+{
+  "cmake.sourceDirectory": "${workspaceFolder}/cplus",
+  "cmake.buildDirectory": "${workspaceFolder}/cplus/build",
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/cplus/build/compile_commands.json",
+  "files.associations": {
+    "*.cpp": "cpp",
+    "*.h": "cpp"
+  }
+}

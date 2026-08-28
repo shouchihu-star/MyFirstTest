@@ -1,0 +1,15 @@
+# Build outputs
+build/
+cplus/build/
+*.o
+*.out
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
